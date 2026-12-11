@@ -1,0 +1,2 @@
+Evidências brutas do incidente: capturas .pcap (tcpdump), exportações de alertas do Wazuh e trechos de log.
+Todos os dados foram gerados no laboratório isolado.
