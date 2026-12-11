@@ -1,0 +1,5 @@
+# Nunca subir credenciais
+senhas*.txt
+*.key
+wazuh-install-files.tar
+wazuh-passwords.txt
