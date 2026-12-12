@@ -37,8 +37,3 @@ Marque com [x] conforme for concluindo.
 ## Missão 7: Documentação
 - [ ] Preencher todos os TODO do README.md
 - [ ] Desenhar topologia (`00-topologia.png`)
-- [ ] Publicar post no LinkedIn
-
-## ⚠️ Antes de publicar
-- [ ] Borrar/remover senhas e tokens dos prints
-- [ ] Conferir se nenhum print mostra a senha do admin do Wazuh
